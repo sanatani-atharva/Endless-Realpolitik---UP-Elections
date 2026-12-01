@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UP 2027 — Endless Realpolitik</title>
+<meta name="description" content="A deep political strategy game of Uttar Pradesh: 403 real constituencies, real leaders, caste arithmetic, alliances, 130+ bills, budgets and coalition intrigue.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Cpath d='M12 44h40v6H12zM16 26h32l-16-12z' fill='%23ff9933'/%3E%3Cpath d='M18 28h4v14h-4zM30 28h4v14h-4zM42 28h4v14h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<div id="boot" class="boot"><div class="boot-logo">UP<span>2027</span></div><div class="boot-bar"><i></i></div><div class="boot-msg">Loading 403 constituencies…</div></div>
+<div id="app"></div>
+<div id="modals"></div>
+<div id="toasts"></div>
+<div id="tip" class="tip" hidden></div>
+
+<!-- configuration (edit when deploying) -->
+<script src="js/config.js"></script>
+<!-- core helpers -->
+<script src="js/core/util.js"></script>
+<!-- data -->
+<script src="js/data/vocab.js"></script>
+<script src="js/data/seats.js"></script>
+<script src="js/data/map.js"></script>
+<script src="js/data/demography.js"></script>
+<script src="js/data/calibration.js"></script>
+<script src="js/data/names.js"></script>
+<script src="js/data/budget.js"></script>
+<script src="js/data/leaders.js"></script>
+<script src="js/data/bills/part1.js"></script>
+<script src="js/data/bills/part2.js"></script>
+<script src="js/data/bills/part3.js"></script>
+<script src="js/data/bills/part4.js"></script>
+<script src="js/data/events.js"></script>
+<!-- game state -->
+<script src="js/core/state.js"></script>
+<!-- engine (no DOM in here) -->
+<script src="js/engine/electorate.js"></script>
+<script src="js/engine/geo.js"></script>
+<script src="js/engine/politicians.js"></script>
+<script src="js/engine/parties.js"></script>
+<script src="js/engine/fronts.js"></script>
+<script src="js/engine/campaign.js"></script>
+<script src="js/engine/election.js"></script>
+<script src="js/engine/government.js"></script>
+<script src="js/engine/legislature.js"></script>
+<script src="js/engine/house.js"></script>
+<script src="js/engine/finance.js"></script>
+<script src="js/engine/poach.js"></script>
+<script src="js/engine/ai.js"></script>
+<script src="js/engine/learning.js"></script>
+<script src="js/engine/narrator.js"></script>
+<script src="js/engine/dilemmas.js"></script>
+<script src="js/engine/turn.js"></script>
+<!-- interface -->
+<script src="js/ui/core.js"></script>
+<script src="js/ui/art.js"></script>
+<script src="js/ui/shell.js"></script>
+<script src="js/ui/screen_setup.js"></script>
+<script src="js/ui/screen_hq.js"></script>
+<script src="js/ui/screen_map.js"></script>
+<script src="js/ui/screen_party.js"></script>
+<script src="js/ui/screen_campaign.js"></script>
+<script src="js/ui/screen_election.js"></script>
+<script src="js/ui/screen_house.js"></script>
+<script src="js/ui/screen_budget.js"></script>
+<script src="js/ui/screen_misc.js"></script>
+<script src="js/ui/app.js"></script>
+</body>
+</html>

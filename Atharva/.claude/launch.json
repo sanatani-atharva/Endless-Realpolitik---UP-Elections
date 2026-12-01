@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "up2027", "runtimeExecutable": "python3", "runtimeArgs": ["/Users/masudali/Downloads/Atharva/up2027/tools/devserver.py", "8128"], "port": 8128 }
+  ]
+}
